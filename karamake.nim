@@ -56,6 +56,7 @@ proc run() =
   var currentSpace = $getCurrentSpace()
 
   writeFile(expandTilde(&"~/karalog1.out"), currentSpace)
+  writeFile(expandTilde(&"~/karalog1.out"), currentProg)
 
   currentSpace = currentSpace.replace("\n", "")
 

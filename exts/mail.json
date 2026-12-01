@@ -34,6 +34,40 @@
   },
 
   {
+    "description": "disable quit, turn to hide",
+    "manipulators": [
+      {
+        "conditions": [
+          {
+            "bundle_identifiers": [
+              "com.apple.mail"
+            ],
+            "type": "frontmost_application_if"
+          }
+        ],
+        "from": {
+          "key_code": "w",
+          "modifiers": {
+            "mandatory": [
+              "command"
+            ]
+          }
+        },
+        "to": [
+          {
+            "key_code": "h",
+            "modifiers":
+             [
+               "command"
+             ]
+          }
+        ],
+        "type": "basic"
+      }
+    ]
+  },
+
+  {
     "description": "go to first 'tab' and clear search",
     "manipulators": [
       {

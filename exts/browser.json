@@ -211,41 +211,6 @@
   },
 
 
-  { "description": "fromD Use Command+D to focus address bar in Firefox",
-    "manipulators": [
-      {
-        "conditions": [
-          {
-            "bundle_identifiers": "##firefoxes",
-            "type": "frontmost_application_if"
-          },
-          {
-            "type": "variable_if",
-            "name": "nav_layer",
-            "value": 0
-          }
-        ],
-        "from": {
-          "key_code": "d",
-          "modifiers": {
-            "mandatory": [
-              "left_gui"
-            ]
-          }
-        },
-        "to": [
-          {
-            "key_code": "l",
-            "modifiers": [
-              "left_gui"
-            ]
-          }
-        ],
-        "type": "basic"
-      }
-    ]
-  },
-
   { "description": "Search text forward command G replacement",
     "manipulators": [
       {
